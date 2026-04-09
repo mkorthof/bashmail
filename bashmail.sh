@@ -35,7 +35,7 @@ subject="$2"
 body="$3"
 
 # Set to 1 or 2 to view stdout in case of issues
-debug=2
+debug=0
 
 ################################################## 
 ## CONFIGURATION VARIABLES
